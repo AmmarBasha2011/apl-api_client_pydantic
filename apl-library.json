@@ -1,0 +1,20 @@
+{
+  "name": "api_client_pydantic",
+  "package": "api-client-pydantic",
+  "version": "1.0.0",
+  "title": "مكتبة api_client_pydantic — مكتبة apiclient_pydantic للغة APL للغة APL",
+  "description": "مكتبة apiclient_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة apiclient_pydantic.",
+  "entry": "api_client_pydantic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "api-client-pydantic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "api_client_pydantic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-api_client_pydantic"
+}
